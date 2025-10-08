@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Yuno!</title>
+<link href="https://fonts.googleapis.com/css2?family=Shizuru&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  /* Basic Reset */
+  * {margin:0; padding:0; box-sizing:border-box;}
+  body {
+    font-family: 'Shizuru', cursive;
+    background: linear-gradient(#fff7c0, #ffe680);
+    color: #333;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+  }
+
+  /* Floating petals / stars animation */
+  .floating {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ffec99;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: float 10s infinite;
+  }
+
+  @keyframes float {
+    0% {transform: translateY(0) rotate(0deg);}
+    50% {transform: translateY(-500px) rotate(180deg);}
+    100% {transform: translateY(0) rotate(360deg);}
+  }
+
+  h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3em;
+    color: #ffcc00;
+    margin-top: 20px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  }
+
+  p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #665500;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.7);
+  }
+
+  /* Heart animation */
+  .heart {
+    color: #ffdd55;
+    font-size: 2em;
+    animation: beat 1s infinite;
+  }
+
+  @keyframes beat {
+    0%,100% {transform: scale(1);}
+    50% {transform: scale(1.3);}
+  }
+
+  audio {display:none;}
+</style>
+</head>
+<body>
+
+<h1>Happy Birthday Yuno! <span class="heart">💛</span></h1>
+
+<p>
+Dear Yuno,<br><br>
+On this special day, I wish you all the warmth, joy, and light that your soul radiates. 🌞  
+According to our stars, our connection is profound and karmically intertwined — your presence in my life is like the gentle sunbeams that brighten even the cloudiest of days.  
+You inspire love, laughter, and dreams, and I feel eternally grateful for our shared moments.  
+May this year unfold blessings aligned with your true purpose, and may every day bring happiness as radiant as your favorite yellow.  
+Always know that you are cherished beyond words, loved beyond measure, and celebrated in the deepest corners of my heart.  
+Happy Birthday, my dearest Yuno! 💛✨
+</p>
+
+<!-- Background music (CAS song) -->
+<audio autoplay loop>
+  <source src="YOUR_CAS_SONG_LINK_HERE.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating petals -->
+<script>
+for(let i=0; i<30; i++){
+  let div=document.createElement('div');
+  div.className='floating';
+  div.style.left=Math.random()*100+'vw';
+  div.style.animationDuration=5 + Math.random()*5+'s';
+  div.style.width=10+Math.random()*20+'px';
+  div.style.height=div.style.width;
+  document.body.appendChild(div);
+}
+</script>
+
+</body>
+</html>
